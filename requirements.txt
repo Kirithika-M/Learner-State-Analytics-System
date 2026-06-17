@@ -1,0 +1,11 @@
+opencv-python
+mediapipe==0.10.9
+numpy
+google-cloud-aiplatform
+Pillow
+hsemotion-onnx
+pandas
+tqdm
+scikit-learn
+xgboost
+imbalanced-learn
